@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "424715788404",
+    "project_id": "gegvpn-39262",
+    "storage_bucket": "gegvpn-39262.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:424715788404:android:8f1760c236f3aecae7f121",
+        "android_client_info": {
+          "package_name": "com.gegvpn.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "424715788404-73e1rgaeuf9cc5jhilq9kl0vdhqdrm8h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.gegvpn.app",
+            "certificate_hash": "216ff678e6761f43d166e7e3a646773766a3d54f"
+          }
+        },
+        {
+          "client_id": "424715788404-lbiro0juaqlkimq5hd8si38nt9o6chpj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.gegvpn.app",
+            "certificate_hash": "e3b33cdd1db3dee9b8e16163da6c1998b14da904"
+          }
+        },
+        {
+          "client_id": "424715788404-oj0rehf91t49n5jdobum2pvh3irpahkv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-8_EOwM6fozChLjdoU3ZkzSw0bPmxALk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "424715788404-oj0rehf91t49n5jdobum2pvh3irpahkv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
